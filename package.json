@@ -1,0 +1,30 @@
+{
+  "name": "the-sedona-method",
+  "version": "1.0.0",
+  "description": "The Sedona Method · 心灵饮食",
+  "main": "main.js",
+  "author": "张张",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --mac",
+    "build:dir": "electron-builder --mac dir"
+  },
+  "build": {
+    "appId": "com.zhangzhang.sedona-method",
+    "productName": "The Sedona Method",
+    "mac": {
+      "category": "public.app-category.healthcare-fitness",
+      "icon": "icon.png",
+      "target": ["dmg", "zip"]
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "files": ["**/*", "!dist/**"]
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  }
+}
